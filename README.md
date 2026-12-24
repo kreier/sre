@@ -1,5 +1,8 @@
 # Scaled Resolution Editor (SRE)
 
+![GitHub License](https://img.shields.io/github/license/kreier/sre)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/sre)
+
 Scaled Resolution Editor (SRE) is a tool for editing the list of GPU-scaled resolutions that are automatically added by the graphics driver. For AMD GPUs, it can also add custom VSR resolutions.
 
 This is just a fork of the work by [ToastyX](https://www.monitortests.com/forum/User-ToastyX) has his first blog post about this in February 2022. Please download the latest version 1.0 from 2024-01-15 directly from [https://www.monitortests.com/forum/Thread-Scaled-Resolution-Editor-SRE](https://www.monitortests.com/forum/Thread-Scaled-Resolution-Editor-SRE) and consider supporting him [on Patreon](https://www.patreon.com/ToastyX).
